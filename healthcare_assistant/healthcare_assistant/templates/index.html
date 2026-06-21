@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Healthcare Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/tabler-icons/2.44.0/tabler-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="app-shell">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="presence-dot" aria-hidden="true"></div>
+      <div class="brand-text">
+        <span class="eyebrow">Conversational AI</span>
+        <h1>Smart Healthcare<br>Assistant</h1>
+      </div>
+    </div>
+
+    <nav class="quick-actions" aria-label="Quick actions">
+      <button class="quick-action" data-prompt="I'd like to book an appointment">
+        <i class="ti ti-calendar-plus" aria-hidden="true"></i> Book appointment
+      </button>
+      <button class="quick-action" data-prompt="I want to check a symptom">
+        <i class="ti ti-stethoscope" aria-hidden="true"></i> Check a symptom
+      </button>
+      <button class="quick-action" data-prompt="Give me a wellness tip">
+        <i class="ti ti-leaf" aria-hidden="true"></i> Wellness tip
+      </button>
+      <button class="quick-action" data-prompt="I want to talk about how I'm feeling">
+        <i class="ti ti-heart" aria-hidden="true"></i> Talk it out
+      </button>
+    </nav>
+
+    <div class="sidebar-section">
+      <h2>Upcoming appointments</h2>
+      <ul id="appointment-list" class="appointment-list">
+        <li class="empty-state">No appointments yet.</li>
+      </ul>
+    </div>
+
+    <div class="disclaimer-box">
+      <i class="ti ti-info-circle" aria-hidden="true"></i>
+      <p>General guidance only — not a medical diagnosis. For emergencies, contact local emergency services immediately.</p>
+    </div>
+  </aside>
+
+  <main class="chat-column">
+    <header class="chat-header">
+      <div class="header-presence">
+        <div class="presence-dot small" aria-hidden="true"></div>
+        <span>Assistant is listening</span>
+      </div>
+      <div id="mood-chip" class="mood-chip" data-mood="neutral">
+        <span class="mood-dot" aria-hidden="true"></span>
+        <span id="mood-label">Mood: —</span>
+      </div>
+    </header>
+
+    <div id="chat-window" class="chat-window" role="log" aria-live="polite">
+      <div class="bubble bot">
+        <p>Hi, I'm your healthcare assistant. I can help with general wellness guidance, symptom information, medication info, appointment scheduling, or just talking through how you're feeling. How can I help today?</p>
+      </div>
+    </div>
+
+    <form id="chat-form" class="chat-input-bar">
+      <button type="button" id="mic-button" class="icon-button" aria-label="Voice input" title="Voice input">
+        <i class="ti ti-microphone" aria-hidden="true"></i>
+      </button>
+      <input
+        id="chat-input"
+        type="text"
+        placeholder="Type how you're feeling, a symptom, or ask to book an appointment…"
+        autocomplete="off"
+        aria-label="Message"
+      >
+      <button type="submit" class="icon-button send-button" aria-label="Send message">
+        <i class="ti ti-send" aria-hidden="true"></i>
+      </button>
+    </form>
+  </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

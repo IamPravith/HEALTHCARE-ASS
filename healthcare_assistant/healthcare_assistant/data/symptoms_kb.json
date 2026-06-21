@@ -1,0 +1,124 @@
+{
+  "disclaimer": "This information is general wellness guidance only, not a medical diagnosis. Always consult a licensed healthcare provider for any persistent, severe, or worsening symptoms.",
+  "symptoms": [
+    {
+      "id": "fever",
+      "aliases": ["fever", "high temperature", "feeling feverish", "running a temperature", "chills"],
+      "category": "general",
+      "advice": "Rest, stay hydrated, and monitor your temperature. Lightweight clothing and a cool environment can help. If fever is above 39.4°C (103°F), lasts more than 3 days, or comes with severe symptoms, seek medical care.",
+      "emergency_flag": false
+    },
+    {
+      "id": "headache",
+      "aliases": ["headache", "head pain", "migraine", "head is pounding"],
+      "category": "general",
+      "advice": "Common causes include stress, dehydration, eye strain, or lack of sleep. Resting in a dark quiet room, hydrating, and gentle neck stretches can help. See a doctor if it's sudden and severe, or with vision changes, confusion, or fever.",
+      "emergency_flag": false
+    },
+    {
+      "id": "cough",
+      "aliases": ["cough", "coughing", "dry cough", "wet cough", "persistent cough"],
+      "category": "respiratory",
+      "advice": "Warm fluids, honey (for adults), and humid air can soothe a cough. See a doctor if it lasts more than 2-3 weeks, produces blood, or is accompanied by high fever or breathlessness.",
+      "emergency_flag": false
+    },
+    {
+      "id": "sore_throat",
+      "aliases": ["sore throat", "throat pain", "throat hurts", "scratchy throat"],
+      "category": "respiratory",
+      "advice": "Warm salt-water gargles, warm fluids, and throat lozenges often help. See a doctor if it lasts more than a week, makes swallowing very difficult, or comes with high fever or a rash.",
+      "emergency_flag": false
+    },
+    {
+      "id": "runny_nose",
+      "aliases": ["runny nose", "cold", "stuffy nose", "sneezing", "congestion"],
+      "category": "respiratory",
+      "advice": "This is often a common cold or allergy. Rest, fluids, and steam inhalation can ease symptoms. See a doctor if symptoms persist beyond 10 days or worsen significantly.",
+      "emergency_flag": false
+    },
+    {
+      "id": "stomach_ache",
+      "aliases": ["stomach ache", "abdominal pain", "stomach pain", "tummy ache", "belly pain"],
+      "category": "digestive",
+      "advice": "Mild stomach discomfort is often linked to diet or stress. Bland food, hydration, and rest can help. Seek care promptly for severe, persistent, or worsening pain, especially with fever or vomiting.",
+      "emergency_flag": false
+    },
+    {
+      "id": "nausea",
+      "aliases": ["nausea", "feel nauseous", "feel sick to my stomach", "queasy"],
+      "category": "digestive",
+      "advice": "Sip clear fluids slowly, eat small bland meals, and avoid strong odors. See a doctor if it's persistent, severe, or paired with significant pain or vomiting.",
+      "emergency_flag": false
+    },
+    {
+      "id": "vomiting",
+      "aliases": ["vomiting", "throwing up", "been sick", "puking"],
+      "category": "digestive",
+      "advice": "Stay hydrated with small frequent sips of water or oral rehydration solution. Avoid solid food until vomiting eases. Seek care if it persists over 24 hours or you notice signs of dehydration.",
+      "emergency_flag": false
+    },
+    {
+      "id": "diarrhea",
+      "aliases": ["diarrhea", "loose motions", "loose stools"],
+      "category": "digestive",
+      "advice": "Stay well hydrated, ideally with an oral rehydration solution, and eat easily digestible food. See a doctor if it lasts more than 2 days, or includes blood, severe pain, or high fever.",
+      "emergency_flag": false
+    },
+    {
+      "id": "fatigue",
+      "aliases": ["fatigue", "tired all the time", "low energy", "exhausted", "no energy"],
+      "category": "general",
+      "advice": "Often linked to sleep, stress, diet, or activity levels. Prioritizing consistent sleep, balanced meals, and light activity can help. See a doctor if fatigue is persistent, unexplained, or affecting daily life.",
+      "emergency_flag": false
+    },
+    {
+      "id": "body_ache",
+      "aliases": ["body ache", "muscle pain", "joint pain", "aching all over", "body pain"],
+      "category": "musculoskeletal",
+      "advice": "Gentle stretching, rest, hydration, and warm compresses often help with mild aches, especially during illness. See a doctor if pain is severe, localized with swelling, or persists beyond a week.",
+      "emergency_flag": false
+    },
+    {
+      "id": "dizziness",
+      "aliases": ["dizziness", "feel dizzy", "lightheaded", "vertigo"],
+      "category": "neurological",
+      "advice": "Sit or lie down right away to avoid falls, and stay hydrated. Frequent or severe dizziness, especially with chest pain, vision changes, or weakness, needs prompt medical evaluation.",
+      "emergency_flag": false
+    },
+    {
+      "id": "rash",
+      "aliases": ["rash", "skin rash", "itchy skin", "red spots on skin"],
+      "category": "skin",
+      "advice": "Avoid scratching, keep the area clean and moisturized, and watch for changes. See a doctor if the rash spreads quickly, blisters, or comes with fever or difficulty breathing.",
+      "emergency_flag": false
+    },
+    {
+      "id": "back_pain",
+      "aliases": ["back pain", "lower back pain", "back hurts"],
+      "category": "musculoskeletal",
+      "advice": "Gentle movement, good posture, and avoiding heavy lifting can help mild back pain. See a doctor if pain is severe, radiates down a leg, or follows an injury.",
+      "emergency_flag": false
+    },
+    {
+      "id": "insomnia",
+      "aliases": ["insomnia", "can't sleep", "trouble sleeping", "sleep problems"],
+      "category": "general",
+      "advice": "A consistent sleep schedule, reduced screen time before bed, and a calm wind-down routine can help. See a doctor if sleep trouble persists for weeks or is affecting your wellbeing.",
+      "emergency_flag": false
+    },
+    {
+      "id": "chest_pain",
+      "aliases": ["chest pain", "chest tightness", "pain in my chest", "crushing chest pain"],
+      "category": "cardiac",
+      "advice": "Chest pain can sometimes signal a serious condition.",
+      "emergency_flag": true
+    },
+    {
+      "id": "shortness_of_breath",
+      "aliases": ["shortness of breath", "can't breathe", "difficulty breathing", "breathless"],
+      "category": "respiratory",
+      "advice": "Difficulty breathing can be a sign of a serious condition.",
+      "emergency_flag": true
+    }
+  ]
+}

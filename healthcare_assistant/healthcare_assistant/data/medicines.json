@@ -1,0 +1,47 @@
+{
+  "disclaimer": "General information only — not a prescription or dosing recommendation. Always check the product label, and consult a pharmacist or doctor before taking any medication, especially for children, pregnant or breastfeeding people, or with existing health conditions.",
+  "medicines": [
+    {
+      "id": "paracetamol",
+      "aliases": ["paracetamol", "acetaminophen", "tylenol"],
+      "general_use": "Commonly used to relieve mild-to-moderate pain (like headaches or body aches) and to reduce fever.",
+      "note": "Generally well tolerated when used as directed on the label. Taking more than the recommended amount can seriously harm the liver, so always follow label dosing or a pharmacist's guidance."
+    },
+    {
+      "id": "ibuprofen",
+      "aliases": ["ibuprofen", "advil", "nsaid"],
+      "general_use": "An anti-inflammatory pain reliever often used for headaches, muscle pain, and fever, and to reduce inflammation.",
+      "note": "Best taken with food. Not suitable for everyone, including some people with stomach, kidney, or heart conditions — check with a pharmacist or doctor if unsure."
+    },
+    {
+      "id": "antihistamine",
+      "aliases": ["antihistamine", "allergy medicine", "cetirizine", "loratadine"],
+      "general_use": "Used to relieve allergy symptoms such as sneezing, runny nose, and itchy eyes.",
+      "note": "Some types can cause drowsiness. Check the label before driving or operating machinery."
+    },
+    {
+      "id": "antacid",
+      "aliases": ["antacid", "heartburn medicine", "acidity tablet"],
+      "general_use": "Used to relieve heartburn, acid reflux, and indigestion by neutralizing stomach acid.",
+      "note": "If you need antacids regularly for more than two weeks, it's worth discussing with a doctor."
+    },
+    {
+      "id": "ors",
+      "aliases": ["ors", "oral rehydration solution", "oral rehydration salts"],
+      "general_use": "Used to replace fluids and electrolytes lost through vomiting, diarrhea, or excessive sweating.",
+      "note": "Especially important for children and older adults during illness involving fluid loss."
+    },
+    {
+      "id": "decongestant",
+      "aliases": ["decongestant", "nasal spray", "cold medicine"],
+      "general_use": "Used to relieve nasal congestion associated with colds, sinus infections, or allergies.",
+      "note": "Nasal decongestant sprays generally shouldn't be used for more than 3 consecutive days to avoid rebound congestion."
+    },
+    {
+      "id": "cough_syrup",
+      "aliases": ["cough syrup", "cough medicine", "cough suppressant"],
+      "general_use": "Used to ease coughing, either by suppressing the cough reflex or loosening mucus depending on the type.",
+      "note": "Check active ingredients before combining with other cold or fever medicines to avoid duplicate dosing."
+    }
+  ]
+}

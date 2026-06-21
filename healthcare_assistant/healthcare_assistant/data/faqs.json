@@ -1,0 +1,60 @@
+{
+  "faqs": [
+    {
+      "question": "how much water should i drink daily",
+      "answer": "A common guideline is around 6-8 glasses (roughly 1.5-2 liters) a day for most adults, though needs vary with activity level, climate, and health. A simple check is to look at urine color — pale yellow generally means you're well hydrated."
+    },
+    {
+      "question": "what are tips for better sleep",
+      "answer": "Try keeping a consistent sleep and wake time, limiting screens for an hour before bed, keeping your room cool and dark, and avoiding caffeine late in the day. If sleep trouble continues for weeks, it's worth talking to a doctor."
+    },
+    {
+      "question": "how can i improve my diet",
+      "answer": "Aim for a balanced plate with vegetables, fruits, whole grains, lean protein, and healthy fats, while limiting ultra-processed food, added sugar, and excess salt. Small, consistent changes tend to stick better than drastic ones."
+    },
+    {
+      "question": "how much exercise do i need per week",
+      "answer": "General guidelines suggest about 150 minutes of moderate aerobic activity per week (like brisk walking), plus muscle-strengthening activity twice a week. Any amount of movement is better than none, so it's fine to start small."
+    },
+    {
+      "question": "how can i reduce stress",
+      "answer": "Regular physical activity, deep breathing or mindfulness practice, adequate sleep, and staying connected with people you trust can all help manage stress. Breaking tasks into smaller steps can also reduce feeling overwhelmed."
+    },
+    {
+      "question": "how do i boost my immune system",
+      "answer": "A balanced diet, regular sleep, staying active, managing stress, and good hygiene like handwashing all support a healthy immune system. There's no single food or supplement that replaces these habits."
+    },
+    {
+      "question": "what is a balanced diet",
+      "answer": "A balanced diet includes a variety of foods across vegetables, fruits, whole grains, protein sources, and healthy fats, in proportions that meet your energy needs without excess of any one group."
+    },
+    {
+      "question": "why is sleep important",
+      "answer": "Sleep helps the body repair itself, supports memory and concentration, regulates mood, and keeps the immune system functioning well. Chronic poor sleep is linked to several long-term health risks."
+    },
+    {
+      "question": "how can i maintain good posture",
+      "answer": "Keep your screen at eye level, shoulders relaxed, feet flat on the floor, and take breaks to stand and stretch every 30-60 minutes if you sit for long periods. Strengthening your core can also help support posture."
+    },
+    {
+      "question": "what are signs of dehydration",
+      "answer": "Common signs include thirst, dark yellow urine, dry mouth, fatigue, and dizziness. Severe dehydration can cause confusion or a rapid heartbeat and needs prompt medical attention."
+    },
+    {
+      "question": "how do i stay healthy during flu season",
+      "answer": "Wash your hands often, avoid close contact with sick people when possible, keep up with recommended vaccinations, get enough sleep, and stay home if you're unwell to avoid spreading illness."
+    },
+    {
+      "question": "why is hand washing important",
+      "answer": "Hand washing removes germs that can cause infections and helps prevent the spread of illness to yourself and others, especially before eating and after coughing, sneezing, or using the restroom."
+    },
+    {
+      "question": "how often should i see a doctor for a general checkup",
+      "answer": "For most healthy adults, an annual general checkup is a reasonable guideline, though frequency can vary based on age, existing conditions, and your doctor's recommendation."
+    },
+    {
+      "question": "what is screen time eye strain",
+      "answer": "Extended screen use can cause dry, tired, or strained eyes. The 20-20-20 rule helps — every 20 minutes, look at something about 20 feet away for 20 seconds."
+    }
+  ]
+}

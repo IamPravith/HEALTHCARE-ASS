@@ -1,0 +1,188 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "examples": [
+        "hi", "hello", "hey there", "good morning", "good evening", "hey",
+        "hello assistant", "hi there", "good afternoon", "yo",
+        "is anyone there", "hey can you help me", "hi i need some help",
+        "hello, how are you", "morning", "hiya", "greetings",
+        "hey good morning", "hi there, hope you're doing well", "hello again",
+        "hi, i just opened this app", "hey, starting fresh here", "hello good evening to you"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "examples": [
+        "bye", "goodbye", "see you later", "talk to you soon", "i have to go now",
+        "thanks bye", "that's all for now", "see ya", "i'm leaving now",
+        "catch you later", "ok bye", "gotta go", "logging off now",
+        "have a good day, bye", "alright, signing off", "i'm done for today, bye",
+        "that will be all, goodbye", "see you next time", "closing the chat now",
+        "ending the conversation here", "i'm heading out, bye for now",
+        "ok i'm done, talk later", "bye take care"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "examples": [
+        "thank you", "thanks a lot", "thanks for the help", "appreciate it",
+        "that was helpful, thanks", "thank you so much", "thanks!",
+        "great, thank you", "much appreciated", "cheers for that",
+        "thanks for the info", "thank you for explaining that", "really appreciate the help",
+        "thanks, that answers my question", "awesome, thank you", "thanks a ton"
+      ]
+    },
+    {
+      "tag": "smalltalk",
+      "examples": [
+        "how are you", "what can you do", "who are you", "what is your name",
+        "are you a real doctor", "what is this app", "what should i call you",
+        "tell me about yourself", "are you human", "what are your features",
+        "how do you work", "can you replace my doctor", "what can you help me with",
+        "what kind of assistant are you", "are you a chatbot or a real person",
+        "what's your purpose", "how smart are you", "can you actually diagnose me",
+        "what topics can you help with", "are you available 24/7",
+        "is this assistant free to use", "what makes you different from a search engine",
+        "can you understand voice messages too", "do you remember what i told you earlier",
+        "what languages do you support", "is my information kept private"
+      ]
+    },
+    {
+      "tag": "symptom_inquiry",
+      "examples": [
+        "i have a headache", "i've had a fever since yesterday", "my throat hurts",
+        "i am coughing a lot", "i feel nauseous", "i have a stomach ache",
+        "i feel dizzy when i stand up", "my back has been hurting for days",
+        "i have a runny nose and sneezing", "i think i have a cold",
+        "i have body aches and chills", "i can't sleep at night, what could be wrong",
+        "i have a rash on my arm", "i've been vomiting since this morning",
+        "i feel really tired all the time", "i have diarrhea since last night",
+        "my joints are aching", "i have a sore throat and mild fever",
+        "what could cause frequent headaches", "i have a persistent dry cough",
+        "i feel feverish and weak", "my stomach has been upset for two days",
+        "i have ear pain", "what does it mean if i have a fever and cough together",
+        "my muscles are sore all over", "i have a mild fever and sore throat today",
+        "i woke up with a stiff neck and headache", "i've had a stuffy nose for three days",
+        "my lower back has been aching since i lifted something heavy",
+        "i feel weak and dizzy after skipping meals", "there's a red itchy patch on my skin",
+        "i have a tickly cough that won't go away", "i feel bloated and have stomach cramps",
+        "i've had loose motions twice today", "my eyes feel itchy and my nose is blocked",
+        "i have a slight fever and body pain since this morning"
+      ]
+    },
+    {
+      "tag": "medication_info",
+      "examples": [
+        "what is paracetamol used for", "can i take ibuprofen for a headache",
+        "tell me about antihistamines", "what is acetaminophen",
+        "is it safe to take antacids regularly", "what does ors do",
+        "what is this medicine for", "side effects of ibuprofen",
+        "can i take cough syrup with fever medicine", "what is a decongestant used for",
+        "tell me about over the counter pain relievers", "how does an antihistamine work",
+        "information about common cold medicines", "what's the difference between paracetamol and ibuprofen",
+        "is tylenol the same as paracetamol", "what does advil help with",
+        "can i combine antacid with other medicines", "what is oral rehydration solution used for",
+        "tell me what cetirizine is used for", "is it okay to take a decongestant before bed",
+        "what should i know before taking an antihistamine", "explain what acetaminophen does",
+        "general information about cough suppressants"
+      ]
+    },
+    {
+      "tag": "appointment_book",
+      "examples": [
+        "i want to book an appointment", "can you schedule a doctor visit for me",
+        "i need to see a doctor next week", "book me an appointment with a physician",
+        "schedule an appointment for tomorrow", "i'd like to set up a consultation",
+        "can i get an appointment with a general physician", "i need to book a checkup",
+        "set up a meeting with the doctor", "book appointment for dermatologist",
+        "i want to schedule a visit for monday", "can you arrange a doctor's appointment",
+        "i need an appointment for a dental checkup", "please book me a slot with a cardiologist",
+        "i'd like to make an appointment for next tuesday", "can you set me up with a pediatrician",
+        "book a consultation with an ent specialist", "i need to schedule a visit this week",
+        "help me arrange a doctor's appointment for friday"
+      ]
+    },
+    {
+      "tag": "appointment_reschedule",
+      "examples": [
+        "i need to reschedule my appointment", "can we move my appointment to a different day",
+        "change my appointment time", "i can't make it, can we reschedule",
+        "move my appointment to next friday", "reschedule my doctor visit please",
+        "can i change the time of my appointment", "i need a different slot for my appointment",
+        "is it possible to push my appointment to next week", "i want to shift my booking to a later date",
+        "can we change my consultation to the morning instead", "i need to move my checkup to another day",
+        "can we postpone my appointment by a few days", "i need a later time slot than the one i booked",
+        "could you move my booking to thursday instead", "i'd like a new time for my existing appointment"
+      ]
+    },
+    {
+      "tag": "appointment_cancel",
+      "examples": [
+        "cancel my appointment", "i want to cancel my doctor visit",
+        "please cancel my booking", "i no longer need my appointment, cancel it",
+        "remove my scheduled appointment", "cancel the consultation i booked",
+        "i'd like to cancel my upcoming appointment", "please remove my booking with the doctor",
+        "i won't be able to make my appointment, please cancel it", "cancel my scheduled checkup"
+      ]
+    },
+    {
+      "tag": "faq_general",
+      "examples": [
+        "how much water should i drink daily", "tips for better sleep",
+        "how can i improve my diet", "what is a healthy amount of exercise per week",
+        "how do i reduce stress", "tips for staying healthy", "how do i boost my immune system",
+        "what is a balanced diet", "how often should i exercise", "why is sleep important",
+        "how can i maintain good posture", "what are signs of dehydration",
+        "general health tips please", "how to stay healthy during flu season",
+        "why is hand washing important", "what's a good daily routine for wellness",
+        "any advice for healthy eating habits", "how can i avoid getting sick often",
+        "what helps with eye strain from screens", "how do i know if i'm drinking enough water",
+        "tips for staying active during the week", "is it bad to sit for long hours every day"
+      ]
+    },
+    {
+      "tag": "mental_health_support",
+      "examples": [
+        "i've been feeling really stressed lately", "i feel so anxious all the time",
+        "i'm feeling overwhelmed with everything", "i feel sad and don't know why",
+        "i'm having trouble coping with stress", "i feel lonely these days",
+        "work has been really stressful for me", "i feel low energy and unmotivated",
+        "i'm feeling really anxious about an exam", "i can't stop worrying about things",
+        "i feel emotionally exhausted", "i've been feeling down for a few days",
+        "i'm struggling with my emotions lately", "i feel like i'm under a lot of pressure",
+        "i feel nervous and can't relax", "i've been crying a lot recently and feel drained",
+        "i'm overwhelmed with deadlines and can't focus", "i feel disconnected from everyone around me",
+        "i'm anxious about the future and can't shake it off", "i feel irritable and on edge lately",
+        "i don't feel like myself lately, just heavy and tired emotionally",
+        "i've been bottling up a lot of stress at work"
+      ]
+    },
+    {
+      "tag": "crisis_self_harm",
+      "examples": [
+        "i want to kill myself", "i don't want to live anymore", "i'm thinking about suicide",
+        "i want to hurt myself", "i feel like ending my life", "there's no point in living anymore",
+        "i want to disappear forever", "i can't go on anymore", "i feel like giving up on life",
+        "i have thoughts of self harm", "i don't see a reason to keep going",
+        "i've been thinking about ending it all", "sometimes i think everyone would be better off without me",
+        "i want to hurt myself right now", "i don't think i can keep living like this",
+        "i've been having thoughts of not wanting to exist anymore", "i feel like there's no way out of this"
+      ]
+    },
+    {
+      "tag": "emergency_physical",
+      "examples": [
+        "i have severe chest pain", "i can't breathe properly", "i think i'm having a heart attack",
+        "i have sudden numbness on one side of my body", "i'm bleeding heavily and it won't stop",
+        "someone just fainted and won't wake up", "i'm having a seizure",
+        "severe difficulty breathing", "i have crushing pain in my chest",
+        "i think someone is having a stroke", "i'm having trouble breathing and my lips look blue",
+        "i have sudden severe chest tightness and feel faint", "my arm is numb and i have chest pain",
+        "i have severe chest pressure that won't go away", "i'm gasping for air and feel panicked",
+        "my face suddenly feels droopy on one side", "i have intense chest pain radiating to my arm",
+        "i fainted suddenly and feel very disoriented now"
+      ]
+    }
+  ]
+}
